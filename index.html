@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <style>
+
+            body {
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                margin: 0;
+                padding: 0;
+            }
+
+            .hover-buttons {
+                transition: all 0.3s ease-in-out;
+            }
+            .hover-buttons:hover {
+                transform: scale(1.2);
+            }
+            .tools p {
+                margin: 0;
+                font-size: 16px;
+                text-align: center;
+            }
+            
+        </style>
+    </head>
+    <body style="background-color: rgb(67, 67, 67)">
+
+
+        <div class="div_container" style="display: flex; justify-content: center;
+        align-items: center; height: 100vh; margin: 0">
+
+            <div class="div_pai" style="display: flex; justify-content: center;
+            height: 80%; gap: 8px">
+                
+
+                <div class="tools" style="display: flex; flex-direction: column;
+                margin-right: auto; background-color: black; width: 50px; height: 100%;
+                border-style: solid; border-color: transparent; border-radius: 12px">
+                    <p style="color: white; margin-top: 12px; font-size: 18px">🔋</p>
+                    <p style="color: white">100%</p>
+                    <p style="color: white; margin-top: 12px; margin-bottom: 12px">Sinal</p>
+                    <p style="color: white; margin-bottom: 12px" id="hora"></p>
+                    <button class="hover-buttons" style="width: 50px; height: 50px;
+                    background: transparent; border: none"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/waze-icon.png" 
+                        style="width: 100%; height: 100%; object-fit: contain"></button>
+                    <button class="hover-buttons" style="width: 50px; height: 50px;
+                    background: transparent; border: none; font-size: 30px">📞</button>
+                    <button class="hover-buttons" style="width: 50px; height: 50px;
+                    background: transparent; border: none; font-size: 30px">🔔</button>
+                    <button class="hover-buttons" style="margin-top: auto; margin-bottom: 12px;
+                    width: 50px; height: 50px;
+                    background: transparent; border: none; font-size: 30px">💡</button>
+                </div>
+                
+
+                <div class="map" style="max-width: 600px; min-width: 200px; height: 100%;
+                flex-grow: 0; flex-shrink: 1; flex-basis: 600px">
+                    <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/02/google-maps-e1707316052388.png?w=1200&h=1200&crop=1"
+                    style="width: 100%; height: 100%; object-fit: cover;
+                    border-style: solid; border-color: transparent; border-radius: 12px">
+                </div>
+                
+
+                <div class="music" style="display: flex; flex-direction: column; gap: 10px;
+                flex-grow: 0; flex-shrink: 0; width: 300px; height: 100%">
+                    
+
+                    <div class="mf1" style="width: 100%; height: 50%; 
+                    background-color: #67809F; border-style: solid; border-color: transparent; border-radius: 12px;
+                    overflow: hidden; box-sizing: border-box">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkPgfOn58pBijOf0SkNZDvwGZ9Ef5upr0Qxg&s"
+                        style=" display: block; width: 100%; height: 100%; object-fit: cover; 
+                        border-color: transparent; border-radius: 12px; box-sizing: border-box">
+                    </div>
+                    
+
+                    <div class="mf2" style="background-color: #67809F;
+                    width: 100%; height: 50%;
+                    border-style: solid; border-color: transparent; border-radius: 12px">
+                        <p style="color: white"><strong>🎵 Circles - Post Malone</strong></p>
+                        <p style="color: white; font-size: 12px">Hollywood's Bleeding</p>
+                        <hr>
+                        <div style="display: flex; flex-direction: row; justify-content: space-evenly; align-items: center;
+                        height: 50%">
+                            <button class="hover-buttons" style="width: 100px; height: 100px;
+                                background: transparent; border: none">
+                                <img src="https://images.emojiterra.com/microsoft/fluent-emoji/15.1/512px/23ea_flat.png"  
+                                style="width: 100%; height: 100%; object-fit: contain">
+                            </button>
+                            <button class="hover-buttons" style="width: 100px; height: 100px;
+                                background: transparent; border: none">
+                                <img src="https://images.emojiterra.com/microsoft/fluent-emoji/15.1/512px/23f8_flat.png"
+                                style="width: 100%; height: 100%; object-fit: contain">
+                            </button>
+                            <button class="hover-buttons" style="width: 100px; height: 100px;
+                                background: transparent; border: none">
+                                <img src="https://images.emojiterra.com/microsoft/fluent-emoji/15.1/1024px/23e9_flat.png"
+                                style="width: 100%; height: 100%; object-fit: contain">
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+        <script>
+            function functionTime() {
+            const now = new Date();
+            document.getElementById('hora').innerHTML = now.toLocaleTimeString([], {
+                hour: '2-digit',
+                minute: '2-digit',
+            });
+        }
+                functionTime();
+                    setInterval(function () {
+	                functionTime();
+                }, 1000);
+        </script>
+    </body>
+</html>
